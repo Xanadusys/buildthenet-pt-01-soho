@@ -2,9 +2,9 @@
 
 _Level: foundation — Enterprise Campus & LAN — Static Addressing · Default Route · DHCP · Switching_
 
-**Status: In progress.** A work-in-progress snapshot; the project is not complete.
+**Status: Verified.** Completed on 2026-12-10; every requirement was machine-checked against the network built in BuildTheNet and passed.
 
-Snapshot taken 2026-12-02. Built in a simulation — no physical or production equipment was involved.
+Snapshot taken 2026-12-10. Built in a simulation — no physical or production equipment was involved.
 
 ## Scenario
 
